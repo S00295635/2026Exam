@@ -6,7 +6,44 @@
         xmlns:local="clr-namespace:_2026Exam"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
+    <Window.Resources>
+        <DataTemplate x:Key="Session">
+            <TextBlock VerticalAlignment="Top" MaxWidth="601" TextTrimming="WordEllipsis" Text="{Binding text}" FontSize="14"/>
+        </DataTemplate>
+    </Window.Resources>
+    <Viewbox>
+        <Grid x:Name="SeesionLst">
+            <ListBox x:Name="MemberLst" HorizontalAlignment="Left" Width="174" Height="379" VerticalAlignment="Bottom" SelectionChanged="MemberLst_SelectionChanged"/>
+            <Label Content="Members" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top" Height="35" Width="164" FontWeight="Bold" FontSize="18"/>
+            <Label Content="Member Details" HorizontalAlignment="Left" Margin="179,10,0,0" VerticalAlignment="Top" Width="611" Height="35" FontWeight="Bold" FontSize="18"/>
+            <Grid HorizontalAlignment="Left" Height="24" Margin="211,74,0,0" VerticalAlignment="Top" Width="35">
+                <Label Content="ID:" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top"/>
+                <TextBlock x:Name="IdText" HorizontalAlignment="Left" Margin="25,4,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Height="16" TextAlignment="Center"/>
+            </Grid>
+            <Grid HorizontalAlignment="Left" Height="24" Margin="400,74,0,0" VerticalAlignment="Top" Width="183">
+                <Label Content="First Name:" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top"/>
+                <TextBlock x:Name="FirstNameText" HorizontalAlignment="Left" Margin="73,0,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Center" Height="16" TextAlignment="Left" Width="110"/>
+            </Grid>
+            <Grid HorizontalAlignment="Left" Height="24" Margin="593,74,0,0" VerticalAlignment="Top" Width="197">
+                <Label Content="Last Name:" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top"/>
+                <TextBlock x:Name="LastNameText" HorizontalAlignment="Left" Margin="72,0,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Center" Height="16" TextAlignment="Left" Width="125"/>
+            </Grid>
+            <Grid HorizontalAlignment="Left" Height="24" Margin="211,123,0,0" VerticalAlignment="Top" Width="189">
+                <Label Content="Contact Number:" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top"/>
+                <TextBlock x:Name="ContactText" HorizontalAlignment="Left" Margin="104,0,0,0" TextWrapping="Wrap" Text="000 000 0000" VerticalAlignment="Center" Height="16" TextAlignment="Left" Width="85"/>
+            </Grid>
+            <Grid HorizontalAlignment="Left" Height="24" Margin="400,123,0,0" VerticalAlignment="Top" Width="183">
+                <Label Content="Membership Type:" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top"/>
+                <TextBlock x:Name="TypeText" HorizontalAlignment="Left" Margin="110,0,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Center" Height="16" TextAlignment="Left" Width="73"/>
+            </Grid>
+            <Grid HorizontalAlignment="Left" Height="24" Margin="593,123,0,0" VerticalAlignment="Top" Width="197">
+                <Label Content="DOB:" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Top"/>
+                <TextBlock x:Name="DOBText" HorizontalAlignment="Left" Margin="40,0,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Center" Height="16" TextAlignment="Left" Width="157"/>
+            </Grid>
+            <Label Content="Training Sessions" HorizontalAlignment="Left" Margin="179,164,0,0" VerticalAlignment="Top" Width="156" FontWeight="Bold" FontSize="18"/>
+            <Button Content="Add Session" HorizontalAlignment="Left" Margin="340,164,0,0" VerticalAlignment="Top" Width="109" Click="Button_Click"/>
+            <ListBox x:Name="SessionLst" Height="223" Margin="179,201,10,0" VerticalAlignment="Top" ItemTemplate="{StaticResource Session}"/>
 
-    </Grid>
+        </Grid>
+    </Viewbox>
 </Window>

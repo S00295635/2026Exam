@@ -1,0 +1,35 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_2026Exam"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" x:Class="_2026Exam.AddSession"
+        mc:Ignorable="d"
+        Title="AddSession" Height="355" Width="300">
+    <Viewbox>
+        <Grid Height="340" Width="300">
+            <Label Content="Add New Training Session" HorizontalAlignment="Center" Margin="0,10,0,0" VerticalAlignment="Top" FontWeight="Bold"/>
+            <Label Content="Date:" HorizontalAlignment="Left" Margin="0,39,0,0" VerticalAlignment="Top"/>
+            <DatePicker Margin="97,39,0,371" HorizontalAlignment="Left" Width="193"/>
+            <Label Content="Start Time:" HorizontalAlignment="Left" Margin="0,68,0,0" VerticalAlignment="Top"/>
+            <materialDesign:TimePicker x:Name="Time" HorizontalAlignment="Left" Margin="97,68,0,0" VerticalAlignment="Top" Width="193" Height="24"/>
+            <Label Content="Session Type:" HorizontalAlignment="Left" Margin="0,97,0,0" VerticalAlignment="Top"/>
+            <ComboBox x:Name="SType" HorizontalAlignment="Left" Margin="97,96,0,0" VerticalAlignment="Top" Width="193">
+                <ComboBoxItem>Strength</ComboBoxItem>
+                <ComboBoxItem>Cardio</ComboBoxItem>
+                <ComboBoxItem>Skills</ComboBoxItem>
+                <ComboBoxItem>Recovery</ComboBoxItem>
+                <ComboBoxItem>Match</ComboBoxItem>
+            </ComboBox>
+            <Label Content="Duration (mins):" HorizontalAlignment="Left" Margin="0,126,0,0" VerticalAlignment="Top"/>
+            <materialDesign:NumericUpDown x:Name="Duration" HorizontalAlignment="Left" Height="24" Margin="98,126,0,0" VerticalAlignment="Top" Width="192" FontSize="11" Value="60"/>
+            <TextBox x:Name="Notes" HorizontalAlignment="Left" Margin="98,166,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="192" Height="111" HorizontalContentAlignment="Left" VerticalContentAlignment="Top"/>
+            <Label Content="Coach Notes:" HorizontalAlignment="Left" Margin="0,155,0,0" VerticalAlignment="Top" Width="78"/>
+            <Button Content="SAVE" HorizontalAlignment="Left" Height="34" Margin="97,293,0,0" VerticalAlignment="Top" Width="193" FontWeight="Bold" Click="SaveButton_Click"/>
+            <Button Content="CANCEL" HorizontalAlignment="Left" Height="34" Margin="4,293,0,0" VerticalAlignment="Top" Width="84" Background="#00673AB7" Foreground="#FF673AB7" BorderBrush="#00673AB7" FontWeight="Bold" Click="CancelButton_Click"/>
+            <DatePicker x:Name="Date" HorizontalAlignment="Left" Margin="97,39,0,0" VerticalAlignment="Top" Width="193" Height="24"/>
+
+        </Grid>
+    </Viewbox>
+</Window>
